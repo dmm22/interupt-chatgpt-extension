@@ -1,0 +1,12 @@
+{
+  "name": "Interupt ChatGPT",
+  "description": "Stop ChatGPT mid stream and send your message",
+  "version": "0.0.1",
+  "manifest_version": 3,
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
